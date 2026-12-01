@@ -38,7 +38,7 @@ def main(sid, vin, out):
     end = 0
     for tag, t0, t1 in SLOTS:
         t0 = max(t0, end + .2)
-        x = load(f'{HERE}/voz/{pre}_{tag}.mp3')
+        x = load(f'{HERE}/voz/{pre}_{tag}' + ('_reel' if tag == 'cta' and os.environ.get('REEL') else '') + '.mp3')  # REEL=1: cierre «Comentá»
         win = t1 - t0
         f = min(1.18, max(1.08, len(x) / SR / win))
         y = tempo(x, f)

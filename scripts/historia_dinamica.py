@@ -265,7 +265,7 @@ def build(spec):
     L['body'], L['bh'] = layout(spec['body'], sans(54, 700), 900, 72, 0)
     L['note'], L['nh'] = layout(spec['note'], sans(38, 500), 880, 50, 0, base=GREY) if spec.get('note') else ([], 0)
     L['bubble'] = bubble()
-    L['c1'], _ = layout('Respondé esta historia|con la palabra', sans(58, 800), 900, 72, 0)
+    L['c1'], _ = layout('Comentá|la palabra' if os.environ.get('REEL') else 'Respondé esta historia|con la palabra', sans(58, 800), 900, 72, 0)  # REEL=1: versión reel
     kwsz = 200 if len(spec['kw']) <= 6 else int(200 * 5.8 / len(spec['kw']))
     L['kw'] = big_answer(spec['kw'], kwsz)
     L['c2'], _ = layout('o escribinos por WhatsApp al|*381 276-8888*', sans(42, 600), 900, 56, 0, base=GREY)
