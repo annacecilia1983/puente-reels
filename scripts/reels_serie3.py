@@ -77,3 +77,15 @@ REELS['S3_08_fal_931'] = dict(tema='sueldos', kw='FAL', scenes=[
     dict(v='p_8', k='text', size=64, t='Nuestra recomendación:|si financiás el resto del 931,|pagá el FAL|*aparte y en término*'),
     dict(v='p_9', k='cta', kw='FAL', t='y armamos tu próximo 931 con vos'),
 ])
+
+# 01/12/2026 · Facturas sin condición frente al IVA del receptor: rechazo automático desde el 1/12/2026 (RG 5616/2024).
+# Versión actualizada del reel del 20/11 (que decía «hoy la autoriza igual» y «30/11 último día»). Voz: voz3/fc_*.mp3
+REELS['S3_09_factura_iva'] = dict(tema='arca', kw='FACTURA', scenes=[
+    dict(v='fc_1', k='hook', label='FACTURA ELECTRÓNICA', size=80, t='*Desde hoy,* ARCA rechaza la factura sin la *condición frente al IVA* de tu cliente'),
+    dict(v='fc_2', k='big', big='1/12/2026', bs=140, t='sin ese dato, ARCA *no autoriza* el comprobante', n='La solicitud de CAE con el campo vacío se rechaza automáticamente.'),
+    dict(v='fc_3', k='text', t='Sin CAE|*no hay factura válida*', n='Si tu cliente es responsable inscripto, se queda sin su crédito fiscal.'),
+    dict(v='fc_4', k='text', size=62, t='No es tu condición:|es la *de tu cliente*', n='Consumidor final, monotributista o responsable inscripto.'),
+    dict(v='fc_5', k='text', size=62, t='¿Facturás con un sistema|*de un proveedor?*|Confirmá que ya|*envía el dato*'),
+    dict(v='fc_6', k='big', big='RG 5616/2024', bs=120, t='de ARCA:|de ahí sale *la obligación*'),
+    dict(v='fc_7', k='cta', kw='FACTURA', t='y revisamos tu facturación'),
+])
