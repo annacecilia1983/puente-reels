@@ -62,3 +62,18 @@ REELS['S3_07_id_fal'] = dict(tema='sueldos', kw='FAL', scenes=[
     dict(v='f_7', k='text', t='Sin ID FAL,|ARCA *cobra igual*|y la CNV te asigna|*un fondo de oficio*', n='Presentar o pagar fuera de término genera intereses y multas.'),
     dict(v='f_8', k='cta', kw='FAL', t='y lo dejamos listo antes de enero'),
 ])
+
+# 30/11/2026 · FAL y 931 atrasado o en plan (referencia: reel de @jessicaklempa_sueldos, no copiado).
+# Fuentes: RG ARCA 5907/2026 (VEP 266-019-019, intereses Ley 11.683), Decreto 1228/2026. Criterio del estudio:
+# 13 aportes (12 meses + aguinaldo) y el FAL no se puede incluir en ningún plan de pagos. Voz: voz3/p_*.mp3
+REELS['S3_08_fal_931'] = dict(tema='sueldos', kw='FAL', scenes=[
+    dict(v='p_1', k='hook', label='F.931 + FAL', t='¿Vas a pagar el 931 *tarde* o en un *plan?*|Primero, mirá el *FAL*'),
+    dict(v='p_2', k='big', big='266-019-019', bs=125, t='el FAL tiene *su propio VEP*', n='Va dentro del F.931 desde el período diciembre 2026.'),
+    dict(v='p_3', k='text', size=64, t='No va a la|*seguridad social:*|va a la cuenta|de tu *ID FAL*', n='La cuenta del empleador en la entidad habilitada que elegiste.'),
+    dict(v='p_4', k='text', size=72, t='El FAL *no se puede*|*incluir* en ningún|*plan de pagos*'),
+    dict(v='p_5', k='big', big='INTERESES', bs=150, t='si lo pagás *fuera de término*', n='Como cualquier deuda con ARCA (Ley 11.683).'),
+    dict(v='p_6', k='big', big='13 APORTES', bs=150, t='consecutivos para poder *usar el fondo*', n='12 meses + el aguinaldo, contados desde que ARCA registra el pago.'),
+    dict(v='p_7', k='text', t='Si el FAL *se atrasa,*|tu fondo *también*'),
+    dict(v='p_8', k='text', size=64, t='Nuestra recomendación:|si financiás el resto del 931,|pagá el FAL|*aparte y en término*'),
+    dict(v='p_9', k='cta', kw='FAL', t='y armamos tu próximo 931 con vos'),
+])
