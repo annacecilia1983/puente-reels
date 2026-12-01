@@ -89,3 +89,14 @@ REELS['S3_09_factura_iva'] = dict(tema='arca', kw='FACTURA', scenes=[
     dict(v='fc_6', k='big', big='RG 5616/2024', bs=120, t='de ARCA:|de ahí sale *la obligación*'),
     dict(v='fc_7', k='cta', kw='FACTURA', t='y revisamos tu facturación'),
 ])
+
+# 30/11/2026 · Mercado Libre + Convenio Multilateral (vendedores de Tucumán). Voz: voz3/ml_*.mp3
+REELS['S3_10_mercadolibre_cm'] = dict(tema='arca', kw='CONVENIO', scenes=[
+    dict(v='ml_1b', k='hook', label='MERCADO LIBRE · TUCUMÁN', size=66, t='¿Sos de *Tucumán* y vendés por *Mercado Libre* a todo el país?|¿Las retenciones se llevan *parte de cada venta?*'),
+    dict(v='ml_2', k='big', big='CONVENIO|MULTILATERAL', bs=105, t='si vendés a otras provincias, tus ingresos se *reparten entre jurisdicciones*'),
+    dict(v='ml_3', k='text', size=62, t='¿Inscripto solo como|*local de Tucumán?*|Las retenciones de otras provincias *no las podés descontar*', n='Terminan siendo un costo de tu venta.'),
+    dict(v='ml_4b', k='big', big='IIBB', bs=230, t='Mercado Libre te *retiene Ingresos Brutos* por tus ventas a cada provincia', n='Con Convenio Multilateral, esas retenciones las descontás en tu declaración jurada.'),
+    dict(v='ml_5b', k='text', size=62, t='*Revisamos* qué te retuvo cada provincia|y *recuperamos* lo que pagaste de más en Ingresos Brutos'),
+    dict(v='ml_6b', k='text', size=62, t='*Presentamos* tus declaraciones por vos|y te *acompañamos* en cada jurisdicción donde vendés'),
+    dict(v='ml_7', k='cta', kw='CONVENIO', t='Somos un estudio de *Tucumán:* revisamos tus retenciones'),
+])
